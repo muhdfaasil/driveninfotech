@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /assets/
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/images/
+
+Sitemap: https://driveninfotech.com/sitemap.xml

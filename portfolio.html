@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Driven Infotech Solutions</title>
+  <meta name="description" content="Explore 15 completed projects by Driven Infotech Solutions — medical websites, ecommerce stores, education portals, construction sites, travel platforms, and more.">
+  <link rel="canonical" href="https://driveninfotech.com/portfolio.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://driveninfotech.com/portfolio.html">
+  <meta property="og:title" content="Portfolio — Driven Infotech Solutions">
+  <meta property="og:description" content="15 completed projects across medical, ecommerce, education, construction, travel and more.">
+  <meta property="og:image" content="https://driveninfotech.com/assets/images/og-home.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-logo">
+          <img src="assets/images/DRIVEN_NEW.png" alt="Driven Infotech Solutions" loading="eager"></a>
+        <ul class="nav-list" role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="#" aria-haspopup="true">Services <svg class="chevron-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9 6 6 6-6"/></svg></a>
+            <ul class="nav-dropdown" role="list">
+              <li><a href="services/seo.html">SEO Optimization</a></li>
+              <li><a href="services/web-design.html">Web Design &amp; Development</a></li>
+              <li><a href="services/mobile-app.html">Mobile App Development</a></li>
+              <li><a href="services/social-media.html">Social Media Marketing</a></li>
+              <li><a href="services/ecommerce.html">Ecommerce Development</a></li>
+              <li><a href="services/branding.html">Branding &amp; Advertising</a></li>
+            </ul>
+          </li>
+          <li><a href="portfolio.html" class="active">Portfolio</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary nav-cta">Start a Project</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-mobile"><span></span><span></span><span></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="nav-mobile" id="nav-mobile" aria-label="Mobile navigation">
+    <ul class="nav-mobile-list" role="list">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+      <li><button class="mobile-nav-toggle-sub" aria-expanded="false" style="background:none;border:none;cursor:pointer;font-family:var(--font-display);font-size:var(--text-2xl);font-weight:700;color:var(--c-text-muted);padding:var(--space-4) 0;border-bottom:1px solid var(--c-border);width:100%;text-align:left;">Services</button>
+        <div class="nav-mobile-sub" style="display:none;"><a href="services/seo.html">SEO Optimization</a><a href="services/web-design.html">Web Design</a><a href="services/mobile-app.html">Mobile App</a><a href="services/social-media.html">Social Media</a><a href="services/ecommerce.html">Ecommerce</a><a href="services/branding.html">Branding</a></div>
+      </li>
+      <li><a href="portfolio.html">Portfolio</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-mobile-footer"><a href="contact.html" class="btn btn-primary btn-lg">Start a Project</a></div>
+  </nav>
+
+  <main id="main-content">
+    <!-- PAGE HERO -->
+    <section class="page-hero" aria-label="Portfolio">
+      <div class="section-number" aria-hidden="true">PF</div>
+      <div class="container">
+        <div class="page-hero-content">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span class="sep" aria-hidden="true">/</span>
+            <span class="current" aria-current="page">Portfolio</span>
+          </nav>
+          <div class="section-label">Our Work</div>
+          <h1>Our Portfolio</h1>
+          <p>15 completed projects spanning medical, ecommerce, education, construction, travel, and more.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO GRID -->
+    <section class="section" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">Completed Projects</div>
+          <h2 class="section-heading reveal" id="portfolio-heading">Work we're <em>proud of</em></h2>
+        </div>
+
+        <!-- FILTERS -->
+        <div class="portfolio-filters" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="medical">Medical</button>
+          <button class="filter-btn" data-filter="ecommerce">Ecommerce</button>
+          <button class="filter-btn" data-filter="education">Education</button>
+          <button class="filter-btn" data-filter="construction">Construction</button>
+          <button class="filter-btn" data-filter="travel">Travel</button>
+          <button class="filter-btn" data-filter="advertising">Advertising</button>
+        </div>
+
+        <!-- PROJECT GRID -->
+        <div class="projects-grid" id="portfolio-grid">
+
+          <article class="project-card portfolio-item reveal" data-category="medical">
+            <img class="project-card-img" src="assets/images/inscon_medical.jpg" alt="Inscon Medical Solutions" loading="lazy">
+            <div class="project-card-overlay">
+              <span class="project-card-tag">Medical Website</span>
+              <h3 class="project-card-title">Inscon Medical Solutions Pvt. Ltd.</h3>
+              <p class="project-card-tagline">Precision Healthcare Innovators.</p>
+              <a href="https://inscon.in/" target="_blank" rel="noopener noreferrer" class="project-card-action">Visit site <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card portfolio-item reveal reveal-delay-1" data-category="ecommerce">
+            <img class="project-card-img" src="assets/images/oneera.jpg" alt="Oneera Furniture" loading="lazy">
+            <div class="project-card-overlay">
+              <span class="project-card-tag">Web Development</span>
+              <h3 class="project-card-title">Oneera Furniture</h3>
+              <p class="project-card-tagline">Virtual Furniture Haven.</p>
+              <a href="https://oneera.in/" target="_blank" rel="noopener noreferrer" class="project-card-action">Visit site <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card portfolio-item reveal reveal-delay-2" data-category="ecommerce">
+            <img class="project-card-img" src="assets/images/zenha_lifestyle.jpg" alt="Zenha Lifestyle" loading="lazy">
+            <div class="project-card-overlay">
+              <span class="project-card-tag">Ecommerce</span>
+              <h3 class="project-card-title">Zenha Lifestyle</h3>
+              <p class="project-card-tagline">Tranquil Lifestyle Retreat.</p>
+              <a href="https://zenhalifestyle.com/" target="_blank" rel="noopener noreferrer" class="project-card-action">Visit site <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card portfolio-item reveal" data-category="education">
+            <div class="project-card-placeholder" aria-hidden="true">IP</div>
+            <div class="project-card-overlay">
+              <span class="project-card-tag">Education Website</span>
+              <h3 class="project-card-title">Irshadiyya Public School</h3>
+              <p class="project-card-tagline">Community Learning Hub.</p>
+              <a href="https://www.irshadiyya.com/" target="_blank" rel="noopener noreferrer" class="project-card-action">Visit site <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card portfolio-item reveal reveal-delay-1" data-category="advertising">
+            <img class="project-card-img" src="assets/images/Family.jpeg" alt="Family Pearl Plastics" loading="lazy">
+            <div class="project-card-overlay">
+              <span class="project-card-tag">Advertising</span>
+              <h3 class="project-card-title">Family Pearl Plastics</h3>
+              <p class="project-card-tagline">Leading Plastic Innovations.</p>
+              <a href="https://familypearl.in/" target="_blank" rel="noopener noreferrer" class="project-card-action">Visit site <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card portfolio-item reveal reveal-delay-2" data-category="medical">
+            <img class="project-card-img" src="assets/images/Dent_pro.jpg" alt="Dent Pro Dental Care" loading="lazy">
+            <div class="project-card-overlay">
+              <span class="project-card-tag">Medical Website</span>
+              <h3 class="project-card-title">Dent Pro</h3>
+              <p class="project-card-tagline">Dental Care Hub.</p>
+              <a href="https://dent-pro.in/" target="_blank" rel="noopener noreferrer" class="project-card-action">Visit site <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card portfolio-item reveal" data-category="construction">
+            <div class="project-card-placeholder" aria-hidden="true">JU</div>
+            <div class="project-card-overlay">
+              <span class="project-card-tag">Construction Website</span>
+              <h3 class="project-card-title">Jisr United Middle East Trading</h3>
+              <p class="project-card-tagline">Global Trading Hub.</p>
+              <a href="https://www.jumetoman.com/" target="_blank" rel="noopener noreferrer" class="project-card-action">Visit site <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card portfolio-item reveal reveal-delay-1" data-category="travel">
+            <div class="project-card-placeholder" aria-hidden="true">HT</div>
+            <div class="project-card-overlay">
+              <span class="project-card-tag">Travel Website</span>
+              <h3 class="project-card-title">Happy Travel Dreamer Holidays</h3>
+              <p class="project-card-tagline">Adventurous Journey Planner.</p>
+              <a href="https://happytraveldreamer.com/" target="_blank" rel="noopener noreferrer" class="project-card-action">Visit site <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card portfolio-item reveal reveal-delay-2" data-category="education">
+            <img class="project-card-img" src="assets/images/ilahia.jpeg" alt="Ilahia Polytechnic College" loading="lazy">
+            <div class="project-card-overlay">
+              <span class="project-card-tag">Education Website</span>
+              <h3 class="project-card-title">Ilahia Polytechnic College</h3>
+              <p class="project-card-tagline">Technical Skills Institute.</p>
+              <a href="https://ilahiapoly.co.in/" target="_blank" rel="noopener noreferrer" class="project-card-action">Visit site <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card portfolio-item reveal" data-category="ecommerce">
+            <img class="project-card-img" src="assets/images/zenha.jpeg" alt="7th Heaven Rented Villas" loading="lazy">
+            <div class="project-card-overlay">
+              <span class="project-card-tag">Luxury Villa Website</span>
+              <h3 class="project-card-title">7th Heaven Rented Villas</h3>
+              <p class="project-card-tagline">Luxurious Villa Rentals.</p>
+              <a href="https://www.7thheavenresort.in/" target="_blank" rel="noopener noreferrer" class="project-card-action">Visit site <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card portfolio-item reveal reveal-delay-1" data-category="medical">
+            <img class="project-card-img" src="assets/images/medical.jpeg" alt="Med X Dentals and Automation" loading="lazy">
+            <div class="project-card-overlay">
+              <span class="project-card-tag">Dental Website</span>
+              <h3 class="project-card-title">Med X Dentals and Automation</h3>
+              <p class="project-card-tagline">Precision Dental Innovations.</p>
+              <a href="https://medxdentals.com/" target="_blank" rel="noopener noreferrer" class="project-card-action">Visit site <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card portfolio-item reveal reveal-delay-2" data-category="construction">
+            <div class="project-card-placeholder" aria-hidden="true">RG</div>
+            <div class="project-card-overlay">
+              <span class="project-card-tag">Contractors Website</span>
+              <h3 class="project-card-title">RGC — Ruda General Contracting</h3>
+              <p class="project-card-tagline">Ruda General Contracting.</p>
+              <a href="https://www.rgcjubail.com/" target="_blank" rel="noopener noreferrer" class="project-card-action">Visit site <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card portfolio-item reveal" data-category="construction">
+            <div class="project-card-placeholder" aria-hidden="true">YM</div>
+            <div class="project-card-overlay">
+              <span class="project-card-tag">Construction / Digital Marketing</span>
+              <h3 class="project-card-title">YMC YM Construction Co. Ltd.</h3>
+              <p class="project-card-tagline">Quality Construction Services.</p>
+              <a href="https://ymccglobal.com/" target="_blank" rel="noopener noreferrer" class="project-card-action">Visit site <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card portfolio-item reveal reveal-delay-1" data-category="medical">
+            <img class="project-card-img" src="assets/images/mc_kuwait.png" alt="Medical Care Kuwait" loading="lazy">
+            <div class="project-card-overlay">
+              <span class="project-card-tag">Medical Website</span>
+              <h3 class="project-card-title">Medical Care, Kuwait</h3>
+              <p class="project-card-tagline">Precision Eye Instruments.</p>
+              <a href="https://www.mckuwait.com/" target="_blank" rel="noopener noreferrer" class="project-card-action">Visit site <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card portfolio-item reveal reveal-delay-2" data-category="travel">
+            <div class="project-card-placeholder" aria-hidden="true">WH</div>
+            <div class="project-card-overlay">
+              <span class="project-card-tag">Travel</span>
+              <h3 class="project-card-title">Wild Huggers</h3>
+              <p class="project-card-tagline">Customized Travel Experiences.</p>
+              <a href="https://wildhuggers.com/" target="_blank" rel="noopener noreferrer" class="project-card-action">Visit site <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section--alt" aria-labelledby="portfolio-cta-heading">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-banner-text">
+            <h2 id="portfolio-cta-heading">Want your project <em>here?</em></h2>
+            <p>Let's create something remarkable together. Tell us about your project and we'll make it happen.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="contact.html" class="btn btn-primary btn-lg">Start a Project</a>
+            <a href="about.html" class="btn btn-outline btn-lg">Learn About Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="nav-logo"><img src="assets/images/DRIVEN_NEW.png" alt="Driven Infotech Solutions" loading="lazy"></a><p>Architects of digital excellence based in Kothamangalam, Kerala, India.</p>
+          <div class="footer-social" aria-label="Social links">
+            <a href="https://www.facebook.com/driveninfotech" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="https://www.instagram.com/driven_infotech_solutions/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line stroke="currentColor" stroke-linecap="round" stroke-width="2" x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+            <a href="https://www.youtube.com/channel/UCLrJ0RnoTvGKkyYk8V3XqRw" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.95C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Services</h4><nav class="footer-links"><a href="services/seo.html">SEO Optimization</a><a href="services/web-design.html">Web Design &amp; Development</a><a href="services/mobile-app.html">Mobile App Development</a><a href="services/social-media.html">Social Media Marketing</a><a href="services/ecommerce.html">Ecommerce Development</a><a href="services/branding.html">Branding &amp; Advertising</a></nav></div>
+        <div class="footer-col"><h4>Company</h4><nav class="footer-links"><a href="about.html">About Us</a><a href="portfolio.html">Portfolio</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a></nav></div>
+        <div class="footer-col"><h4>Get In Touch</h4>
+          <div class="footer-contact-item"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/></svg><span>Kothamangalam, Kerala — 686691</span></div>
+          <div class="footer-contact-item"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg><span>info@driveninfotech.com</span></div>
+          <div class="footer-contact-item"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.18 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.57a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>(+91) 98 4658 3115</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>Copyrights &copy; 2025 All Rights Reserved by Driven Infotech Solutions.</p><div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div></div>
+    </div>
+  </footer>
+
+  <div class="wa-widget" role="complementary" aria-label="WhatsApp chat">
+    <div class="wa-panel" id="wa-panel" role="dialog" aria-modal="true" aria-label="Chat with Driven Infotech">
+      <div class="wa-panel-header"><h4>Chat with Driven Infotech</h4><p>We'll reply as soon as possible</p></div>
+      <form class="wa-panel-body" id="wa-form" novalidate>
+        <input type="text" name="wa-name" class="form-input" placeholder="Your Name *" required aria-label="Your name">
+        <select name="wa-service" class="form-select" required aria-label="Service required"><option value="" disabled selected>Service Required *</option><option>SEO Optimization</option><option>Website Design and Development</option><option>Mobile Application Design and Development</option><option>Social Media Marketing</option><option>Ecommerce Design and Development</option><option>Branding and Advertising Design</option></select>
+        <textarea name="wa-message" class="form-textarea" placeholder="Message *" required aria-label="Your message"></textarea>
+        <button type="submit" class="wa-submit-btn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.556 4.122 1.528 5.856L0 24l6.335-1.509A11.947 11.947 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.684-.507-5.217-1.395l-.374-.222-3.882.924.993-3.73-.245-.385A9.95 9.95 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>Send on WhatsApp</button>
+      </form>
+    </div>
+    <button class="wa-btn" id="wa-btn" aria-label="Open WhatsApp chat" aria-expanded="false" aria-controls="wa-panel"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.556 4.122 1.528 5.856L0 24l6.335-1.509A11.947 11.947 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.684-.507-5.217-1.395l-.374-.222-3.882.924.993-3.73-.245-.385A9.95 9.95 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></button>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
